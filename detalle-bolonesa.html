@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Fogón Casero - Pasta a la Boloñesa</title>
+  <!-- Conecta con la hoja de estilos CSS -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- CABECERA CON LOGO Y MENÚ -->
+  <header id="arriba">
+    <img src="img/logo.svg" alt="Logo Fogón Casero" class="logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="recetas.html">Recetas</a></li>
+        <li><a href="detalle-carrilleras.html">Carrilleras</a></li>
+        <!-- class="activo" marca que estamos viendo Boloñesa -->
+        <li><a href="detalle-bolonesa.html" class="activo">Boloñesa</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CUERPO PRINCIPAL -->
+  <main>
+    <!-- Contenedor blanco con borde y relleno para la ficha -->
+    <article class="ficha-detalle">
+      <h1>Pasta a la Boloñesa Tradicional</h1>
+      <p>Salsa italiana clásica cocinada lentamente con carne picada y tomate natural.</p>
+
+      <!-- LISTA NO ORDENADA (<ul>): ingredientes sin orden fijo -->
+      <h2>Ingredientes (Lista no ordenada)</h2>
+      <ul>
+        <li>400 g de pasta (espaguetis o tallarines)</li>
+        <li>400 g de carne picada mixta</li>
+        <li>500 g de tomate triturado natural</li>
+        <li>1 cebolla, 1 zanahoria, aceite y sal</li>
+      </ul>
+
+      <!-- LISTA ORDENADA (<ol>): pasos numerados en orden -->
+      <h2>Pasos de preparación (Lista ordenada)</h2>
+      <ol>
+        <li>Pochar la cebolla y la zanahoria muy picadas con aceite de oliva.</li>
+        <li>Añadir la carne picada, salpimentar y dorar bien.</li>
+        <li>Incorporar el tomate y cocinar 30 minutos a fuego suave antes de mezclar con la pasta.</li>
+      </ol>
+
+      <!-- TABLA ESTRUCTURADA: cabecera, cuerpo y pie -->
+      <h2>Tabla Nutricional</h2>
+      <table>
+        <!-- Cabecera de la tabla -->
+        <thead>
+          <tr>
+            <th>Nutriente</th>
+            <th>Cantidad</th>
+          </tr>
+        </thead>
+
+        <!-- Cuerpo de la tabla (filas pares sombreadas desde CSS) -->
+        <tbody>
+          <tr>
+            <td>Calorías</td>
+            <td>520 kcal</td>
+          </tr>
+          <tr>
+            <td>Proteínas</td>
+            <td>26 g</td>
+          </tr>
+          <tr>
+            <td>Hidratos</td>
+            <td>64 g</td>
+          </tr>
+        </tbody>
+
+        <!-- Pie de la tabla con el resumen final -->
+        <tfoot>
+          <tr>
+            <td>Total ración</td>
+            <td>Plato único energético</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <!-- REPRODUCTOR DE VÍDEO DE YOUTUBE -->
+      <h2>Vídeo de la receta</h2>
+      <iframe src="https://www.youtube.com/embed/JBRSe7fPFMA"
+              title="Vídeo de la receta"
+              allowfullscreen>
+      </iframe>
+
+      <!-- ENLACE EXTERNO: se abre en pestaña nueva -->
+      <p>Más recetas de pasta en:
+        <a href="https://www.bonviveur.es" target="_blank">Bon Viveur (Enlace externo)</a>
+      </p>
+      <br>
+
+      <!-- Botón para volver al catálogo -->
+      <a href="recetas.html" class="boton">← Volver a recetas</a>
+    </article>
+  </main>
+
+  <!-- BOTÓN FLOTANTE VOLVER ARRIBA -->
+  <a href="#arriba" class="volver-arriba">↑ Subir</a>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>2026 Fogón Casero - Proyecto HTML5 y CSS3</p>
+  </footer>
+
+</body>
+</html>

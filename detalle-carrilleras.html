@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Fogón Casero - Carrilleras al Vino</title>
+  <!-- Conecta con la hoja de estilos CSS -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- CABECERA CON LOGO Y MENÚ -->
+  <header id="arriba">
+    <img src="img/logo.svg" alt="Logo Fogón Casero" class="logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="recetas.html">Recetas</a></li>
+        <!-- class="activo" marca que estamos viendo Carrilleras -->
+        <li><a href="detalle-carrilleras.html" class="activo">Carrilleras</a></li>
+        <li><a href="detalle-bolonesa.html">Boloñesa</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CUERPO PRINCIPAL -->
+  <main>
+    <!-- Contenedor blanco con borde y relleno para la ficha -->
+    <article class="ficha-detalle">
+      <h1>Carrilleras al Vino Tinto</h1>
+      <p>Guiso tradicional de carne tierna cocinada a fuego lento.</p>
+
+      <!-- LISTA NO ORDENADA (<ul>): para elementos sin orden obligatorio -->
+      <h2>Ingredientes (Lista no ordenada)</h2>
+      <ul>
+        <li>8 carrilleras de cerdo</li>
+        <li>2 cebollas y 2 zanahorias</li>
+        <li>500 ml de vino tinto</li>
+        <li>Aceite de oliva y sal</li>
+      </ul>
+
+      <!-- LISTA ORDENADA (<ol>): para pasos que siguen un orden numérico -->
+      <h2>Pasos de preparación (Lista ordenada)</h2>
+      <ol>
+        <li>Dorar las carrilleras en una cazuela con aceite.</li>
+        <li>Sofreír la cebolla y la zanahoria picadas.</li>
+        <li>Añadir el vino tinto y cocinar 60 minutos a fuego lento.</li>
+      </ol>
+
+      <!-- TABLA ESTRUCTURADA: dividida en cabecera, cuerpo y pie -->
+      <h2>Tabla Nutricional</h2>
+      <table>
+        <!-- Cabecera de la tabla -->
+        <thead>
+          <tr>
+            <th>Nutriente</th>
+            <th>Cantidad</th>
+          </tr>
+        </thead>
+
+        <!-- Cuerpo de la tabla (las filas pares se colorean solas desde el CSS) -->
+        <tbody>
+          <tr>
+            <td>Calorías</td>
+            <td>480 kcal</td>
+          </tr>
+          <tr>
+            <td>Proteínas</td>
+            <td>38 g</td>
+          </tr>
+          <tr>
+            <td>Grasas</td>
+            <td>22 g</td>
+          </tr>
+        </tbody>
+
+        <!-- Pie de la tabla con el resumen final -->
+        <tfoot>
+          <tr>
+            <td>Total ración</td>
+            <td>Plato principal completo</td>
+          </tr>
+        </tfoot>
+      </table>
+
+   <iframe src="https://www.youtube.com/embed/OvEN0uHBdFI"
+        title="Vídeo de la receta"
+        allowfullscreen>
+</iframe>
+
+      <!-- ENLACE EXTERNO: target="_blank" lo abre en una pestaña nueva -->
+      <p>Más información en:
+        <a href="https://www.directoalpaladar.com" target="_blank">Directo al Paladar (Enlace externo)</a>
+      </p>
+      <br>
+
+      <!-- Botón para volver al listado general -->
+      <a href="recetas.html" class="boton">← Volver a recetas</a>
+    </article>
+  </main>
+
+  <!-- BOTÓN FLOTANTE VOLVER ARRIBA -->
+  <a href="#arriba" class="volver-arriba">↑ Subir</a>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>2026 Fogón Casero - Proyecto HTML5 y CSS3</p>
+  </footer>
+
+</body>
+</html>

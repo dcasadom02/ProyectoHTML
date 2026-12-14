@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Fogón Casero - Recetas</title>
+  <!-- Conecta con la hoja de estilos CSS -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- CABECERA CON LOGO Y MENÚ -->
+  <header id="arriba">
+    <img src="img/logo.svg" alt="Logo Fogón Casero" class="logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <!-- class="activo" marca que estamos en Recetas -->
+        <li><a href="recetas.html" class="activo">Recetas</a></li>
+        <li><a href="detalle-carrilleras.html">Carrilleras</a></li>
+        <li><a href="detalle-bolonesa.html">Boloñesa</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CUERPO PRINCIPAL -->
+  <main>
+    <h1>Listado de Recetas (20 platos)</h1>
+    <p>Las dos primeras son recetas destacadas y enlazan a su página de detalle.</p>
+    <br>
+
+    <!-- CONTENEDOR FLEXIBLE: coloca las tarjetas por filas y salta abajo si no caben -->
+    <section class="lista-tarjetas">
+
+      <!-- TARJETA 1 (DESTACADA): lleva la clase extra "destacada" para darle borde dorado -->
+      <article class="tarjeta destacada">
+        <span class="etiqueta-estrella">★ DESTACADA</span>
+        <img src="img/plato.svg" alt="Carrilleras al Vino">
+        <h3>1. Carrilleras al Vino</h3>
+        <p><strong>Tipo:</strong> Carnes</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.9)</p>
+        <br>
+        <!-- Enlace a la primera página de detalle -->
+        <a href="detalle-carrilleras.html" class="boton">Ver detalle</a>
+      </article>
+
+      <!-- TARJETA 2 (DESTACADA): también lleva la clase "destacada" -->
+      <article class="tarjeta destacada">
+        <span class="etiqueta-estrella">★ DESTACADA</span>
+        <img src="img/plato.svg" alt="Pasta a la Boloñesa">
+        <h3>2. Pasta a la Boloñesa</h3>
+        <p><strong>Tipo:</strong> Pastas</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.9)</p>
+        <br>
+        <!-- Enlace a la segunda página de detalle -->
+        <a href="detalle-bolonesa.html" class="boton">Ver detalle</a>
+      </article>
+
+      <!-- TARJETAS 3 A 20: tarjetas normales con título, imagen, categoría y valoración -->
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Tortilla de Patatas">
+        <h3>3. Tortilla de Patatas</h3>
+        <p><strong>Tipo:</strong> Clásicos</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.8)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Paella Valenciana">
+        <h3>4. Paella Valenciana</h3>
+        <p><strong>Tipo:</strong> Arroces</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.8)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Gazpacho Andaluz">
+        <h3>5. Gazpacho Andaluz</h3>
+        <p><strong>Tipo:</strong> Sopas frías</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.7)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Croquetas de Jamón">
+        <h3>6. Croquetas de Jamón</h3>
+        <p><strong>Tipo:</strong> Tapas</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.9)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Lentejas Estofadas">
+        <h3>7. Lentejas Estofadas</h3>
+        <p><strong>Tipo:</strong> Legumbres</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.6)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Salmorejo Cordobés">
+        <h3>8. Salmorejo Cordobés</h3>
+        <p><strong>Tipo:</strong> Sopas frías</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.8)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Pulpo a la Gallega">
+        <h3>9. Pulpo a la Gallega</h3>
+        <p><strong>Tipo:</strong> Mariscos</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.8)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Fabada Asturiana">
+        <h3>10. Fabada Asturiana</h3>
+        <p><strong>Tipo:</strong> Legumbres</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.8)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Pisto Manchego">
+        <h3>11. Pisto Manchego</h3>
+        <p><strong>Tipo:</strong> Verduras</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.5)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Merluza en Salsa Verde">
+        <h3>12. Merluza Salsa Verde</h3>
+        <p><strong>Tipo:</strong> Pescados</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.7)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Arroz con Leche">
+        <h3>13. Arroz con Leche</h3>
+        <p><strong>Tipo:</strong> Postres</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.8)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Tarta de Queso">
+        <h3>14. Tarta de Queso</h3>
+        <p><strong>Tipo:</strong> Postres</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.9)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Albóndigas en Salsa">
+        <h3>15. Albóndigas en Salsa</h3>
+        <p><strong>Tipo:</strong> Carnes</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.7)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Ensaladilla Rusa">
+        <h3>16. Ensaladilla Rusa</h3>
+        <p><strong>Tipo:</strong> Tapas</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.6)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Churros con Chocolate">
+        <h3>17. Churros y Chocolate</h3>
+        <p><strong>Tipo:</strong> Desayunos</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.8)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Marmitako de Bonito">
+        <h3>18. Marmitako de Bonito</h3>
+        <p><strong>Tipo:</strong> Pescados</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.7)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Torrijas de Leche">
+        <h3>19. Torrijas de Leche</h3>
+        <p><strong>Tipo:</strong> Postres</p>
+        <p><strong>Nota:</strong> ★★★★★ (4.9)</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/plato.svg" alt="Patatas Bravas">
+        <h3>20. Patatas Bravas</h3>
+        <p><strong>Tipo:</strong> Tapas</p>
+        <p><strong>Nota:</strong> ★★★★☆ (4.7)</p>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- BOTÓN FLOTANTE VOLVER ARRIBA -->
+  <a href="#arriba" class="volver-arriba">↑ Subir</a>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>2026 Fogón Casero - Proyecto HTML5 y CSS3</p>
+  </footer>
+
+</body>
+</html>

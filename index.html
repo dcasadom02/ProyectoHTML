@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Indica al navegador que el documento usa HTML5 -->
+<html lang="es">
+
+<head>
+  <!-- Permite mostrar tildes y la letra ñ correctamente -->
+  <meta charset="UTF-8">
+  <!-- Título que aparece en la pestaña del navegador -->
+  <title>Fogón Casero - Inicio</title>
+  <!-- Conecta este HTML con nuestra hoja de estilos CSS -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- CABECERA: contiene el logotipo y el menú de navegación -->
+  <!-- El id="arriba" sirve como destino para el botón flotante "Subir" -->
+  <header id="arriba">
+    <!-- Logotipo propio en formato vectorial SVG -->
+    <img src="img/logo.svg" alt="Logo Fogón Casero" class="logo">
+
+    <!-- Menú principal de navegación entre las 5 páginas -->
+    <nav>
+      <ul>
+        <!-- class="activo" resalta la página en la que estamos ahora -->
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="recetas.html">Recetas</a></li>
+        <li><a href="detalle-carrilleras.html">Carrilleras</a></li>
+        <li><a href="detalle-bolonesa.html">Boloñesa</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CUERPO PRINCIPAL DE LA PÁGINA -->
+  <main>
+
+    <!-- Sección superior de bienvenida (Hero / Portada) -->
+    <section class="portada">
+      <h1>Fogón Casero</h1>
+      <p>Tu web de recetas tradicionales explicadas de forma sencilla.</p>
+      <br>
+      <!-- Enlace con aspecto de botón que lleva al catálogo -->
+      <a href="recetas.html" class="boton">Ver las 20 recetas</a>
+    </section>
+
+    <!-- Sección con 3 bloques resumen del contenido de la web -->
+    <section class="cajas-inicio">
+
+      <!-- Caja 1: acceso al listado general -->
+      <div class="caja">
+        <h2>Recetario Completo</h2>
+        <p>Consulta nuestro listado con 20 platos caseros, su categoría y valoración.</p>
+        <br>
+        <a href="recetas.html" class="boton">Ir a Recetas</a>
+      </div>
+
+      <!-- Caja 2: acceso a las recetas destacadas -->
+      <div class="caja">
+        <h2>Platos Estrella</h2>
+        <p>Descubre nuestras 2 recetas destacadas con vídeo y tabla nutricional.</p>
+        <br>
+        <a href="detalle-carrilleras.html" class="boton">Ver Carrilleras</a>
+      </div>
+
+      <!-- Caja 3: acceso al formulario -->
+      <div class="caja">
+        <h2>Contacto</h2>
+        <p>Envíanos tus dudas o sugerencias a través de nuestro formulario.</p>
+        <br>
+        <a href="contacto.html" class="boton">Ir a Contacto</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Botón flotante que sube suavemente al principio (#arriba) -->
+  <a href="#arriba" class="volver-arriba">↑ Subir</a>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>2026 Fogón Casero - Proyecto HTML5 y CSS3</p>
+  </footer>
+
+</body>
+</html>

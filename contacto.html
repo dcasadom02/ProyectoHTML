@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Fogón Casero - Contacto</title>
+  <!-- Conecta con la hoja de estilos CSS (ahí está el cambio de rojo a verde) -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- CABECERA CON LOGO Y MENÚ -->
+  <header id="arriba">
+    <img src="img/logo.svg" alt="Logo Fogón Casero" class="logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="recetas.html">Recetas</a></li>
+        <li><a href="detalle-carrilleras.html">Carrilleras</a></li>
+        <li><a href="detalle-bolonesa.html">Boloñesa</a></li>
+        <!-- class="activo" marca que estamos en Contacto -->
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CUERPO PRINCIPAL -->
+  <main>
+    <h1>Formulario de Contacto</h1>
+    <p>Rellena todos los campos. El formulario cambiará de rojo a verde cuando todo sea válido.</p>
+    <br>
+
+    <!-- INICIO DEL FORMULARIO -->
+    <!-- action="#" envía a la misma página; method="get" envía los datos por la URL -->
+    <!-- En CSS, form:valid detecta si TODOS los campos con "required" están bien -->
+    <form action="#" method="get">
+
+      <!-- 1. CAMPO TIPO TEXT CON EXPRESIÓN REGULAR (pattern) -->
+      <!-- required: obliga a rellenarlo -->
+      <!-- pattern: solo acepta letras (con tildes y ñ) y espacios, entre 3 y 30 caracteres -->
+      <div class="campo">
+        <label for="nombre">Nombre (solo letras, 3-30 caracteres):</label>
+        <input type="text" id="nombre" name="nombre" required
+               pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,30}"
+               placeholder="Ej: Daniel Casado">
+      </div>
+
+      <!-- 2. CAMPO TIPO EMAIL CON EXPRESIÓN REGULAR -->
+      <!-- Exige texto + @ + dominio + punto + al menos 2 letras -->
+      <div class="campo">
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required
+               pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+               placeholder="ejemplo@correo.com">
+      </div>
+
+      <!-- 3. CAMPO TIPO TEL (TELÉFONO) CON EXPRESIÓN REGULAR -->
+      <!-- [6789] obliga a empezar por 6, 7, 8 o 9; [0-9]{8} exige otros 8 números -->
+      <div class="campo">
+        <label for="telefono">Teléfono (9 números):</label>
+        <input type="tel" id="telefono" name="telefono" required
+               pattern="[6789][0-9]{8}"
+               placeholder="Ej: 612345678">
+      </div>
+
+      <!-- 4. CAMPO TIPO NUMBER (NÚMEROS CON MÍNIMO Y MÁXIMO) -->
+      <!-- min="16" y max="99" impiden poner edades fuera de ese rango -->
+      <div class="campo">
+        <label for="edad">Edad (16 a 99):</label>
+        <input type="number" id="edad" name="edad" required
+               min="16" max="99"
+               placeholder="Ej: 22">
+      </div>
+
+      <!-- 5. CAMPO TIPO RADIO (BOTÓN DE OPCIÓN ÚNICA) -->
+      <!-- Ambos llevan el mismo name="nivel" para que solo puedas marcar uno -->
+      <!-- Con poner required en el primero, obliga a elegir una opción -->
+      <div class="campo">
+        <label>Nivel de cocina:</label>
+        <input type="radio" name="nivel" value="principiante" required> Principiante
+        <input type="radio" name="nivel" value="experto"> Experto
+      </div>
+
+      <!-- 6. LISTA DESPLEGABLE (SELECT) -->
+      <!-- La primera opción tiene value="" para que required obligue a cambiarla -->
+      <div class="campo">
+        <label for="motivo">Motivo de consulta:</label>
+        <select id="motivo" name="motivo" required>
+          <option value="">-- Elige una opción --</option>
+          <option value="duda">Duda sobre una receta</option>
+          <option value="sugerencia">Sugerir receta nueva</option>
+        </select>
+      </div>
+
+      <!-- 7. ÁREA DE TEXTO LARGO (TEXTAREA) -->
+      <!-- rows="4" define la altura; minlength="10" exige escribir mínimo 10 letras -->
+      <div class="campo">
+        <label for="mensaje">Mensaje (mínimo 10 caracteres):</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required
+                  minlength="10"
+                  placeholder="Escribe tu consulta..."></textarea>
+      </div>
+
+      <!-- 8. CAMPO TIPO CHECKBOX (CASILLA DE VERIFICACIÓN) -->
+      <!-- required obliga a marcar la casilla antes de enviar -->
+      <div class="campo">
+        <label>
+          <input type="checkbox" name="acepto" required> Acepto las condiciones
+        </label>
+      </div>
+
+      <!-- 9. BOTÓN DE ENVÍO (SUBMIT) -->
+      <!-- Comprueba todas las validaciones y envía el formulario -->
+      <button type="submit" class="boton">Enviar formulario</button>
+
+    </form>
+    <!-- FIN DEL FORMULARIO -->
+
+  </main>
+
+  <!-- BOTÓN FLOTANTE VOLVER ARRIBA -->
+  <a href="#arriba" class="
